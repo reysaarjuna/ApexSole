@@ -1,0 +1,119 @@
+.about-section {
+  padding: 6rem 0;
+  background-color: white;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-desc {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.about-features {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.feature-icon {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.feature-item h4 {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+  color: var(--text-primary);
+}
+
+.feature-item p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Visual Mockup Area */
+.about-visual {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual-card {
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.visual-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  padding: 2rem;
+  color: white;
+}
+
+.visual-overlay h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.visual-overlay p {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.875rem;
+}
+
+.main-card {
+  width: 80%;
+  height: 80%;
+  z-index: 2;
+  background-color: var(--bg-secondary);
+  /* Placeholder image pattern */
+  background-image: linear-gradient(45deg, var(--bg-primary) 25%, transparent 25%, transparent 75%, var(--bg-primary) 75%, var(--bg-primary)), 
+                    linear-gradient(45deg, var(--bg-primary) 25%, transparent 25%, transparent 75%, var(--bg-primary) 75%, var(--bg-primary));
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+.accent-card {
+  width: 60%;
+  height: 60%;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  background-color: var(--accent-primary);
+  transform: translate(20px, 20px);
+}
